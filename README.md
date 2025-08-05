@@ -1,3 +1,0 @@
-# primeiro-site-
-
-**James Hetfield**
